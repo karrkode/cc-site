@@ -33,7 +33,9 @@ Each part has its own repository on GitHub.
 
 The site has these files:
 - `public/index.html`: the HTML.
-- `public/css/site.css`: the styles.
+- `public/css/site.css`: the styles. `fonts.css` declares the fonts (CC-268), `404.css` styles the 404 page and `deployments.css` the Deployments page.
+- `public/404.html`: the page CloudFront shows for any missing path.
+- `public/deployments.html` (with `js/deployments.js` and `css/deployments.css`): the Deployments page at `/deployments.html`. It is a separate, read-only page, outside the single-page app and its scripts. It reads the public GitHub Actions API for this repo and cc-backend and shows the latest production deploy of the site and the API, and a table of recent production runs, refreshing every 60 seconds. It uses no credentials and writes nothing. It has its own plain styling and isn't Lakefront; restyling it is a separate decision.
 - `public/js/`: the scripts, one file for each area of the site. `water.js` draws the water patterns (see "The look" below).
 - `public/img/`: the link-preview image. The dolphins are SVG symbols in `index.html`, not image files (CC-139).
 - `scripts/`: the checks and tests that GitHub Actions runs (section 9), and the script that stamps the asset links.

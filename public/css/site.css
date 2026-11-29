@@ -1245,7 +1245,7 @@ a.cal-link { display: inline-flex; align-items: center; } /* CC-170: a link amon
 
 /* CC-159: My Week's line to the journal, on a rule under the week */
 .week-tojournal { display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; margin-top: 48px; padding-top: 8px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 1rem; }
-/* the Culture Journal (CC-98), its own page since CC-159, at reading width. A folded entry is its row and its three words as an italic deck. */
+/* the Culture Journal (CC-98), its own page, at reading width. A folded entry is its row and its three words as an italic deck. */
 /* CC-252: the journal's welcome box, a calm note (info-soft) under the deck. Signed in it has a 44px close in the corner. */
 .jw { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 8px; max-width: 820px; margin-top: 28px; padding: 18px 10px 18px 20px; background: var(--info-soft); color: var(--on-info-soft); }
 .jw-in { display: grid; gap: 8px; padding-right: 10px; }
