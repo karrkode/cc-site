@@ -19,6 +19,9 @@ public/index.html        the page's HTML
 public/css/site.css      its styles
 public/js/               its scripts, by area, loaded in order (see js/core.js)
 public/404.html          shown by CloudFront for any missing path
+public/deployments.html  the Deployments page: latest production deploys of the site and API, from the public GitHub Actions API (read-only)
+public/js/deployments.js its script (not part of the single page's script order)
+public/css/deployments.css  its styles
 public/img/              images the page uses (the link preview; the dolphins are SVG in index.html, CC-139)
 public/js/vendor/        qrcode.js, for crew invite QR codes (CC-86), kept with the site so invite links stay private
 scripts/check_pages.py   checks run in CI before every deploy

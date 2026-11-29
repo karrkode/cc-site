@@ -8,6 +8,8 @@ serves this site locally on http://localhost:4173.
 
 - `public/js/*.js` are plain scripts, loaded in the order of the `<script>` tags in `public/index.html`. They share
   one global scope, so check that a name is free before adding it.
+- `public/deployments.html` is a separate read-only page with its own `js/deployments.js` and `css/deployments.css`. It is not
+  one of the single page's scripts and shares no scope with them. It shows production deploys from the public GitHub Actions API.
 - `start.js` routes on the URL hash (`#account`, `#submit`, `#approvals`, ...). Links in emails use these.
 - Colors are theme tokens. Check new UI in both light and dark themes and at phone width.
 - **No pills or rounded chips, ever.** A tag ("Best"), a toggle, a day or time cell is a box with sharp corners (`border-radius: 0`)

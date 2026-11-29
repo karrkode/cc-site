@@ -51,7 +51,7 @@ function onAuthChange() {
   loadPolls(); // CC-297
   if (isAdmin()) updateIssuesCount();
 }
-// Where signing in leads (AFTER_SIGN_IN): back to the page that asked (CC-104, CC-105, CC-117, CC-159, CC-237), or Home
+// Where signing in leads (AFTER_SIGN_IN): back to the page that asked, or Home
 function returnAfterSignIn() {
   var back = AFTER_SIGN_IN; AFTER_SIGN_IN = null;
   if (back === "home") { ROUTE = location.hash; show("home"); return; } // CC-237: Home takes the sign-in page's place, so Back doesn't land on the account page
@@ -253,7 +253,7 @@ document.addEventListener("keydown", function (ev) { // Escape closes the picker
   if (toggle) { closeMyPlan(toggle); toggle.focus(); }
 });
 
-// ---------- My Week: the week ahead (CC-97; Lakefront since CC-146) ----------
+// ---------- My Week: the week ahead (CC-97) ----------
 // A week at a time from today, one line per day in listings style (design brief, section 10): the events you're going
 // to that day as event rows (CC-140) with Change plan and Tell a crew, or, on an empty day, one "Find something →"
 // line (CC-131). Previous and Next step a week at a time (never before this week; at most two years out, as far as a
@@ -1041,7 +1041,7 @@ function ownWeekRowHTML(o) {
     '<span class="wk-when"><span>Added by you</span></span></a></li>';
 }
 
-// ---------- My Week page (CC-105; renamed in CC-118) ----------
+// ---------- My Week page ----------
 // The week ahead, on its own page (#week). Signed out, a word on what it's for and a way to sign in that comes back here.
 var AFTER_SIGN_IN = null; // where to go once signed in: "crews", "week", "journal", "submit", "e/<id>" or "home"
 function openWeek() { renderWeekPage(); show("week"); }
@@ -1078,7 +1078,7 @@ $("journal-welcome-x").addEventListener("click", function () {
 });
 
 // ---------- your name in the header, and its menu (CC-105) ----------
-// Signed in, the header shows your name (or "Your account"); it opens a menu: Crews, My Week, Culture Journal (CC-159), Invite a Friend, Account
+// Signed in, the header shows your name (or "Your account"); it opens a menu: Crews, My Week, Culture Journal, Invite a Friend, Account
 // settings, Sign out. Arrow keys, Home and End move through it; Escape or Tab closes it and returns to your name.
 // CC-137: on a phone the menu sits in the masthead's sheet instead, as a plain list under your name. CC-242: your name
 // is a bar there that opens and shuts the list (sheetBar, util.js).
